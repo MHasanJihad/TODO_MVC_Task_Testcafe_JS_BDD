@@ -1,0 +1,19 @@
+{
+  "name": "todomvc-testcafe-bdd",
+  "packageManager": "yarn@4.17.0",
+  "type": "module",
+  "scripts": {
+    "test": "gherkin-testcafe chrome --concurrency 3 features/**/*.js features/**/*.feature",
+    "test:positive": "yarn test --tags @positive",
+    "test:negative": "yarn test --tags @negative"
+  },
+  "devDependencies": {
+    "cucumber": "6.0.7",
+    "gherkin-testcafe": "^7.4.0",
+    "testcafe": "^3.7.5",
+    "winston": "^3.19.0"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^13.0.0"
+  }
+}
